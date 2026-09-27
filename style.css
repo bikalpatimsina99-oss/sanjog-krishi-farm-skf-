@@ -1,6 +1,6 @@
 /* Website text */
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Kristy', sans-serif;
 }
 
 /* Main title */
@@ -19,7 +19,7 @@ h2 {
 
 /* Card titles */
 h3 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'poppins', sans-serif;
     font-weight: 600;
 }
 /* =========================
@@ -37,7 +37,7 @@ html {
 }
 
 body {
-    font-family: "DM Sans", sans-serif;
+    font-family: "lapis", sans-serif;
     color: #18351f;
     background: #f7f8f1;
     line-height: 1.6;
@@ -4427,4 +4427,41 @@ html {
 /* Slight zoom when mouse enters */
 .mouse-photo:hover img {
     transform: scale(1.12);
+}.social-float {
+  position: fixed;
+  right: 20px;
+  bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.social-float a {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #176b45;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+  transition: .3s;
+}
+
+.social-float a:hover {
+  transform: translateX(-6px) scale(1.1);
+}/* Main headings */
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+}
+
+/* Navigation, buttons, paragraphs and footer */
+body,
+nav,
+button,
+footer {
+    font-family: "DM Sans", sans-serif;
 }
