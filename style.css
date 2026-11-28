@@ -4465,3 +4465,270 @@ button,
 footer {
     font-family: "DM Sans", sans-serif;
 }
+
+/* =================================
+   SKF PROFESSIONAL CONTACT SECTION
+================================= */
+
+.skf-contact {
+  padding: 100px 7%;
+  background: #f5f7f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.skf-contact-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* LEFT SIDE */
+
+.skf-contact-info {
+  color: #173b25;
+}
+
+.skf-eyebrow {
+  display: inline-block;
+  color: #a7833d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.skf-contact-info h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.12;
+  margin: 0 0 25px;
+  font-weight: 600;
+}
+
+.skf-contact-info h2 span {
+  color: #a7833d;
+  font-style: italic;
+}
+
+.skf-contact-info > p {
+  color: #667568;
+  line-height: 1.9;
+  font-size: 15px;
+  max-width: 430px;
+  margin-bottom: 35px;
+}
+
+.skf-contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.skf-contact-detail > span {
+  width: 48px;
+  height: 48px;
+  background: #e6eddf;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+}
+
+.skf-contact-detail strong {
+  font-size: 14px;
+}
+
+.skf-contact-detail p {
+  color: #778276;
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+
+.skf-contact-note {
+  margin-top: 45px;
+  padding-left: 18px;
+  border-left: 3px solid #b18b43;
+  color: #a7833d;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 17px;
+}
+
+/* FORM CARD */
+
+.skf-form-card {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 22px;
+  border: 1px solid #e9ede5;
+  box-shadow: 0 20px 60px rgba(26, 57, 35, 0.08);
+  transition: 0.3s ease;
+}
+
+.skf-form-card:hover {
+  box-shadow: 0 25px 65px rgba(26, 57, 35, 0.13);
+  transform: translateY(-3px);
+}
+
+.skf-form-heading > span {
+  color: #a7833d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.skf-form-heading h3 {
+  color: #173b25;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.skf-form-heading p {
+  color: #829084;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+/* INPUTS */
+
+.skf-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.skf-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 21px;
+}
+
+.skf-field label {
+  color: #294b32;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.skf-field input,
+.skf-field select,
+.skf-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 16px;
+  border: 1px solid #e0e7dd;
+  border-radius: 10px;
+  background: #fbfcfa;
+  color: #263c2c;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.skf-field input,
+.skf-field select {
+  height: 51px;
+}
+
+.skf-field textarea {
+  resize: vertical;
+  min-height: 125px;
+}
+
+.skf-field input:focus,
+.skf-field select:focus,
+.skf-field textarea:focus {
+  border-color: #789b69;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(90, 137, 76, 0.09);
+}
+
+.skf-field input::placeholder,
+.skf-field textarea::placeholder {
+  color: #a5aea5;
+}
+
+/* SUBMIT BUTTON */
+
+.skf-submit-btn {
+  width: 100%;
+  padding: 16px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #173b25;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: 0.3s ease;
+}
+
+.skf-submit-btn span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.skf-submit-btn:hover {
+  background: #285c36;
+  box-shadow: 0 8px 20px rgba(23, 59, 37, 0.2);
+}
+
+.skf-submit-btn:hover span {
+  transform: translateX(5px);
+}
+
+.skf-form-footer {
+  text-align: center;
+  color: #829084;
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+  .skf-contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .skf-contact {
+    padding: 70px 6%;
+  }
+}
+
+@media (max-width: 550px) {
+  .skf-form-card {
+    padding: 25px 20px;
+  }
+
+  .skf-input-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .skf-form-heading h3 {
+    font-size: 25px;
+  }
+
+  .skf-contact-info h2 {
+    font-size: 43px;
+  }
+}
+.signature-font {
+    font-family: 'Allura', cursive;
+    font-size: 38px;
+    font-weight: 400;
+    color: #6d9d47;
+}
