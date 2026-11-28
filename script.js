@@ -12,6 +12,7 @@ const nav = document.querySelector(".header nav");
 menu.addEventListener("click", function () {
 
     nav.classList.toggle("open");
+    menu.setAttribute("aria-expanded", nav.classList.contains("open"));
 
 });
 
@@ -19,17 +20,6 @@ menu.addEventListener("click", function () {
 // Close menu when a navigation link is clicked
 
 const navLinks = document.querySelectorAll(".header nav a");
-
-
-navLinks.forEach(function (link) {
-
-    link.addEventListener("click", function () {
-
-        nav.classList.remove("open");
-
-    });
-
-});
 
 
 navLinks.forEach(function (link) {
@@ -59,25 +49,25 @@ function showFarmPhoto(type) {
     const farmData = {
 
         "fresh-fields": {
-            image: "fresh-fields.jpg",
+            image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85",
             title: "Fresh Fields",
             description: "Our fresh fields are carefully cultivated with healthy and sustainable farming practices."
         },
 
         "daily-harvest": {
-            image: "daily-harvest.jpg",
+            image: "https://images.unsplash.com/photo-1523742814522-5b2b7f8d5f3d?auto=format&fit=crop&w=1300&q=85",
             title: "Daily Harvest",
             description: "Fresh vegetables harvested regularly from Sanjog Krishi Farm."
         },
 
         "seasonal-fruits": {
-            image: "seasonal-fruits.jpg",
+            image: "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
             title: "Seasonal Fruits",
             description: "Naturally grown seasonal fruits from our farm."
         },
 
         "farm-life": {
-            image: "farm-life.jpg",
+            image: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1500&q=85",
             title: "Farm Life",
             description: "Experience everyday life at Sanjog Krishi Farm."
         }
@@ -102,7 +92,21 @@ function backToGallery() {
 
     boxes.style.display = "grid";
     photoView.classList.remove("active");
-}/* =====================================================
+}
+
+
+function toggleFish(card) {
+    card.classList.toggle("active");
+}
+
+
+// This file is an ES module, so expose functions used by inline HTML handlers.
+window.showFarmPhoto = showFarmPhoto;
+window.backToGallery = backToGallery;
+window.toggleFish = toggleFish;
+
+
+/* =====================================================
    FLOATING LINES
    Vanilla JavaScript version of React Bits FloatingLines
 ===================================================== */
