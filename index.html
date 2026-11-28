@@ -1,39 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <head>
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-      <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-        <!-- SKF Typography -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link
-  href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
-  rel="stylesheet"
->
-<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Sanjog Krishi Farm | Where Nature Meets Freshness</title>
-
-  <link rel="stylesheet" href="style.css">
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   >
-</head>
-</head>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -48,7 +27,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     <span>Sanjog <strong>Krishi Farm</strong></span>
 </div>
 
-        <button class="menu" aria-label="Open menu">
+        <button class="menu" type="button" aria-label="Open menu" aria-expanded="false">
             ☰
         </button>
 
@@ -254,7 +233,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
         <p>
           Tomato, cauliflower, cabbage, potato,
-          carrot, spinach, cucumber and broccoli.
+          carrot, cucumber and spinch.
         </p>
 
         <span>Seasonal produce</span>
@@ -440,7 +419,134 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
      SKF CONTACT EXPERIENCE
      ===================================================== -->
 
-<section class="skf-contact-3d" id="contact">
+<section class="skf-contact" id="contact">
+  <div class="skf-contact-container">
+
+    <div class="skf-contact-info">
+      <span class="skf-eyebrow">LET'S CONNECT</span>
+
+      <h2>Let's Grow<br><span>Together.</span></h2>
+      <p class="signature-font">Sanjog Krishi Farm</p>
+
+      <p>
+        Have a question about our fresh products,
+        farm visits, or agricultural services?
+        Send us a message. We'd love to hear from you.
+      </p>
+
+      <div class="skf-contact-detail">
+        <span>📍</span>
+        <div>
+          <strong>Our Location</strong>
+          <p>Hasandaha, Morang, Nepal</p>
+        </div>
+      </div>
+
+      <div class="skf-contact-detail">
+        <span>🌱</span>
+        <div>
+          <strong>Our Promise</strong>
+          <p>Freshness, quality and sustainability.</p>
+        </div>
+      </div>
+
+      <div class="skf-contact-note">
+        "Where Nature Meets Freshness."
+      </div>
+    </div>
+    
+
+    <div class="skf-form-card">
+      <div class="skf-form-heading">
+        <span>CONTACT FORM</span>
+        <h3>Send Us a Message</h3>
+        <p class="signature-font">
+    Sanjog Krishi Farm
+</p>
+        <p>Fill out the details below and we'll get back to you.</p>
+      </div>
+
+      <form
+        action="https://formspree.io/f/mwllgbbz"
+        method="POST"
+        class="skf-form"
+      >
+
+        <div class="skf-input-row">
+          <div class="skf-field">
+            <label for="skf-name">Full Name *</label>
+            <input
+              type="text"
+              id="skf-name"
+              name="name"
+              placeholder="eg: Bikalpa Timsina"
+              required
+            />
+          </div>
+
+          <div class="skf-field">
+            <label for="skf-phone">Phone Number *</label>
+            <input
+              type="tel"
+              id="skf-phone"
+              name="phone"
+              placeholder="+977 98XXXXXXXX"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="skf-field">
+          <label for="skf-email">Email Address *</label>
+          <input
+            type="email"
+            id="skf-email"
+            name="email"
+            placeholder="example@gmail.com"
+            required
+          />
+        </div>
+
+        <div class="skf-field">
+          <label for="skf-subject">What can we help you with? *</label>
+          <select id="skf-subject" name="subject" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Product Inquiry</option>
+            <option>Place an Order</option>
+            <option>Farm Visit</option>
+            <option>Business Collaboration</option>
+            <option>Agricultural Services</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="skf-field">
+          <label for="skf-message">Your Message *</label>
+          <textarea
+            id="skf-message"
+            name="message"
+            rows="5"
+            placeholder="Tell us how we can help you..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="skf-submit-btn">
+          Send Message <span>→</span>
+        </button>
+
+        <p class="skf-form-footer">
+          🌿 Thank you for connecting with Sanjog Krishi Farm.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="skf-contact-3d" id="visit">
 
   <!-- Decorative 3D object -->
   <div class="skf-contact-orbit" aria-hidden="true">
@@ -487,16 +593,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     <div class="skf-contact-actions">
 
       <a
-        href="#shop"
+        href="shop.html"
         class="skf-contact-button skf-contact-primary"
       >
         Explore our shop
       </a>
 
 
-      <!-- Replace YOUR_NUMBER with your WhatsApp number -->
       <a
-        href="https://wa.me/YOUR_NUMBER?text=Hello%20Sanjog%20Krishi%20Farm"
+        href="https://wa.me/9811028672?text=Hello%20Sanjog%20Krishi%20Farm"
         class="skf-contact-button skf-contact-whatsapp"
         target="_blank"
         rel="noopener"
@@ -645,7 +750,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </span>
 
             <h2>
-                Faram
+                Farm
                 <em>To your plate.</em>
             </h2>
 
@@ -798,7 +903,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <!-- ================= FARM ================= -->
 
-    <section id="farm" class="farm-banner">
+    <section id="farm-banner" class="farm-banner">
 
         <div>
 
@@ -947,7 +1052,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </video>
 
             <div class="fish-video-content">
-                <h3>Meet our liitle baby</h3>
+                <h3>Meet our little baby</h3>
                 <p>
                     tiny legs, small in size and big in attitude
                 </p>
@@ -1318,7 +1423,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
    
     
-</script>
 <!-- WhatsApp Floating Button -->
 <a href="https://wa.me/9811028672"
    class="whatsapp-float"
@@ -1331,18 +1435,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
 </a>
 <div class="social-float">
-  <a href="https://www.instagram.com/sanjogkrishifarm?stkn=N2Zrang2MXdoamg2&utm_source=qr" target="_blank">
+  <a href="https://www.instagram.com/sanjogkrishifarm?stkn=N2Zrang2MXdoamg2&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
     <i class="fab fa-instagram"></i>
   </a>
 
-  <a href="https://www.facebook.com/bikalpa.timsina.3" target="_blank">
+  <a href="https://www.facebook.com/bikalpa.timsina.3" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
     <i class="fab fa-facebook-f"></i>
   </a>
-
-  <a href="YOUR_tiktok_URL" target="_blank">
-    <i class="fab fa-tiktok"></i>
-  </a>
-
 
 </div></body>
 
